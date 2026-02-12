@@ -1,5 +1,5 @@
 [project]
-name = "gemini-docs-mcp"
+name = "iflow-mcp_philschmid-gemini-docs-mcp"
 authors = [
     { name = "Philipp Schmid", email = "philschmid@google.com" }
 ]
@@ -17,6 +17,9 @@ dependencies = [
 
 [project.scripts]
 gemini-docs-mcp = "gemini_docs_mcp.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["gemini_docs_mcp"]
 
 [build-system]
 requires = ["hatchling"]
